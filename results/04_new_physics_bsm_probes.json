@@ -1,0 +1,155 @@
+{
+  "run_id": "50_supercritical_bsm_probes_20261226T153229Z",
+  "wall_s": 2.72,
+  "baseline_uu_mono": {
+    "R_cr_fm": 32.6219,
+    "T_pos_16p9_kev": 278.68
+  },
+  "probe1_yukawa_fifth_force": [
+    {
+      "m_phi_mev": 0.1,
+      "lambda_fm": 1973.27,
+      "dR_cr_dalpha5_fm": 69580.0,
+      "dT_pos_dalpha5_kev": 1142400.0,
+      "fair_1kev_bound_alpha5": 8.754e-07,
+      "fair_5kev_bound_alpha5": 4.377e-06,
+      "paper3_ca_bound_alpha5": 3.1e-12,
+      "gain_over_ca_1kev": 0.0
+    },
+    {
+      "m_phi_mev": 0.5,
+      "lambda_fm": 394.654,
+      "dR_cr_dalpha5_fm": 60425.0,
+      "dT_pos_dalpha5_kev": 1050200.0,
+      "fair_1kev_bound_alpha5": 9.522e-07,
+      "fair_5kev_bound_alpha5": 4.761e-06,
+      "paper3_ca_bound_alpha5": null,
+      "gain_over_ca_1kev": null
+    },
+    {
+      "m_phi_mev": 1.0,
+      "lambda_fm": 197.327,
+      "dR_cr_dalpha5_fm": 53101.0,
+      "dT_pos_dalpha5_kev": 955170.0,
+      "fair_1kev_bound_alpha5": 1.047e-06,
+      "fair_5kev_bound_alpha5": 5.235e-06,
+      "paper3_ca_bound_alpha5": 4.94e-11,
+      "gain_over_ca_1kev": 0.0
+    },
+    {
+      "m_phi_mev": 5.0,
+      "lambda_fm": 39.465,
+      "dR_cr_dalpha5_fm": 23804.0,
+      "dT_pos_dalpha5_kev": 535800.0,
+      "fair_1kev_bound_alpha5": 1.866e-06,
+      "fair_5kev_bound_alpha5": 9.332e-06,
+      "paper3_ca_bound_alpha5": null,
+      "gain_over_ca_1kev": null
+    },
+    {
+      "m_phi_mev": 10.0,
+      "lambda_fm": 19.733,
+      "dR_cr_dalpha5_fm": 11719.0,
+      "dT_pos_dalpha5_kev": 322310.0,
+      "fair_1kev_bound_alpha5": 3.103e-06,
+      "fair_5kev_bound_alpha5": 1.551e-05,
+      "paper3_ca_bound_alpha5": 3.65e-09,
+      "gain_over_ca_1kev": 0.0
+    },
+    {
+      "m_phi_mev": 17.0,
+      "lambda_fm": 11.607,
+      "dR_cr_dalpha5_fm": 5493.2,
+      "dT_pos_dalpha5_kev": 177690.0,
+      "fair_1kev_bound_alpha5": 5.628e-06,
+      "fair_5kev_bound_alpha5": 2.814e-05,
+      "paper3_ca_bound_alpha5": 1.04e-08,
+      "gain_over_ca_1kev": 0.0
+    },
+    {
+      "m_phi_mev": 30.0,
+      "lambda_fm": 6.578,
+      "dR_cr_dalpha5_fm": 2014.2,
+      "dT_pos_dalpha5_kev": 73655.0,
+      "fair_1kev_bound_alpha5": 1.358e-05,
+      "fair_5kev_bound_alpha5": 6.788e-05,
+      "paper3_ca_bound_alpha5": null,
+      "gain_over_ca_1kev": null
+    },
+    {
+      "m_phi_mev": 100.0,
+      "lambda_fm": 1.973,
+      "dR_cr_dalpha5_fm": 36.621,
+      "dT_pos_dalpha5_kev": 2507.7,
+      "fair_1kev_bound_alpha5": 0.0003988,
+      "fair_5kev_bound_alpha5": 0.001994,
+      "paper3_ca_bound_alpha5": 3.42e-07,
+      "gain_over_ca_1kev": 0.0
+    }
+  ],
+  "probe2_co_arising_nonlinear_qed": [
+    {
+      "E_star_over_E_S": 100.0,
+      "E_star_V_m": 1.323e+20,
+      "R_cr_fm": 18.0009,
+      "delta_R_cr_fm": -14.621,
+      "T_pos_kev": 0.0,
+      "delta_T_pos_kev": -278.68,
+      "detectability": "YES (>5 keV)"
+    },
+    {
+      "E_star_over_E_S": 200.0,
+      "E_star_V_m": 2.646e+20,
+      "R_cr_fm": 18.0009,
+      "delta_R_cr_fm": -14.621,
+      "T_pos_kev": 0.0,
+      "delta_T_pos_kev": -278.68,
+      "detectability": "YES (>5 keV)"
+    },
+    {
+      "E_star_over_E_S": 500.0,
+      "E_star_V_m": 6.615e+20,
+      "R_cr_fm": 18.0009,
+      "delta_R_cr_fm": -14.621,
+      "T_pos_kev": 0.0,
+      "delta_T_pos_kev": -278.68,
+      "detectability": "YES (>5 keV)"
+    },
+    {
+      "E_star_over_E_S": 1000.0,
+      "E_star_V_m": 1.323e+21,
+      "R_cr_fm": 29.3553,
+      "delta_R_cr_fm": -3.2666,
+      "T_pos_kev": 98.24,
+      "delta_T_pos_kev": -180.43,
+      "detectability": "YES (>5 keV)"
+    },
+    {
+      "E_star_over_E_S": 2000.0,
+      "E_star_V_m": 2.646e+21,
+      "R_cr_fm": 31.7906,
+      "delta_R_cr_fm": -0.8313,
+      "T_pos_kev": 189.71,
+      "delta_T_pos_kev": -88.97,
+      "detectability": "YES (>5 keV)"
+    },
+    {
+      "E_star_over_E_S": 5000.0,
+      "E_star_V_m": 6.615e+21,
+      "R_cr_fm": 32.4864,
+      "delta_R_cr_fm": -0.1355,
+      "T_pos_kev": 252.58,
+      "delta_T_pos_kev": -26.09,
+      "detectability": "YES (>5 keV)"
+    },
+    {
+      "E_star_over_E_S": 10000.0,
+      "E_star_V_m": 1.323e+22,
+      "R_cr_fm": 32.5871,
+      "delta_R_cr_fm": -0.0348,
+      "T_pos_kev": 270.55,
+      "delta_T_pos_kev": -8.12,
+      "detectability": "YES (>5 keV)"
+    }
+  ]
+}

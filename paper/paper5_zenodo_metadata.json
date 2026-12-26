@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Supercritical QED Vacuum Diving and Real-Time Positron Spectroscopy in Heavy-Ion Collisions Across Combined Charge 164-192",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-26",
+    "creators": [
+      {
+        "name": "Barrett, Peyton Randolph",
+        "affiliation": "Independent Theoretical Physics Research"
+      }
+    ],
+    "description": "We present a self-contained, first-principles relativistic study of supercritical QED vacuum diving, real-time electron-positron pair creation, and beyond-Standard-Model (BSM) strong-field probes across five benchmark heavy-ion collision systems: Pb+Pb (Z=164), Th+Th (180), U+U (184), U+Cm (188), and Cm+Cm (192). Using a kinetic-balanced 2D axisymmetric two-center finite-nucleus Dirac solver (s1/2 + d3/2 + d5/2, converged to 0.0000 fm from 44 to 56 radial functions per channel), we reproduce published GSI/FAIR critical diving radii to 0.1%-1.1% (U+U: 34.47 fm; U+Cm: 42.52 fm; Cm+Cm: 51.06 fm; Pb+Pb subcritical), demonstrate that quadrupole d-wave mixing shifts R_cr outward by +1.23 to +3.24 fm, extract a linear supercritical law R_cr(Z_tot) = 2.014*(Z_tot - 166.77) fm (max residual 0.24 fm) and Dirac-sea positron resonance peaks (291.6 keV in U+U), and quantify leading-order QED Uehling vacuum polarization (+0.455 to +0.497 fm). Unitary Crank-Nicolson time-dependent Dirac propagation (norm drift <= 8.7e-15) separates pure dynamical background in subcritical Pb+Pb (flat, 0.93x over 8 zs) from spontaneous vacuum decay in U+U (4.34x surge to 4.535e-2, spectral sharpening onto ~292-325 keV, Gamma_spont = 1.44 keV). Applying this engine to BSM physics reveals a sharp complementarity: optical-clock King plots surpass U+U positron spectroscopy by 500-1000x for scalar Yukawa fifth forces (10-100 MeV, X17), whereas for Co-Arising / Born-Infeld non-linear vacuum permittivity eps_eff(E) = eps_0[1 + (E/E_*)^2], the E ~ 500 E_S field in U+U completely quenches vacuum diving for E_* <= 500 E_S (-278.7 keV) and retains a measurable -8.1 keV shift out to E_* = 10,000 E_S (1.32e22 V/m) — 100x beyond LHC light-by-light scattering bounds.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "supercritical QED",
+      "heavy-ion collisions",
+      "Dirac equation",
+      "vacuum decay",
+      "positron spectroscopy",
+      "Uehling vacuum polarization",
+      "GSI FAIR",
+      "two-center Dirac",
+      "nuclear sticking time",
+      "strong-field QED"
+    ],
+    "language": "eng"
+  }
+}

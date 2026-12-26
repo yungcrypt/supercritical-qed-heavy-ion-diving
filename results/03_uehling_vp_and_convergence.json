@@ -1,0 +1,53 @@
+{
+  "run_id": "49_uehling_vp_convergence_20261226T151822Z",
+  "wall_s": 2.08,
+  "basis_convergence_uu_2d": [
+    {
+      "n_basis": 28,
+      "R_cr_2d_fm": 34.46
+    },
+    {
+      "n_basis": 36,
+      "R_cr_2d_fm": 34.46
+    },
+    {
+      "n_basis": 44,
+      "R_cr_2d_fm": 34.4658
+    },
+    {
+      "n_basis": 56,
+      "R_cr_2d_fm": 34.4658
+    }
+  ],
+  "basis_shift_44_to_56_fm": 0.0,
+  "uehling_shifts": [
+    {
+      "name": "Th + Th",
+      "Z_tot": 180,
+      "R_cr_bare_mono_fm": 25.664,
+      "R_cr_uehling_mono_fm": 26.162,
+      "delta_R_cr_uehling_fm": 0.497
+    },
+    {
+      "name": "U + U",
+      "Z_tot": 184,
+      "R_cr_bare_mono_fm": 32.622,
+      "R_cr_uehling_mono_fm": 33.102,
+      "delta_R_cr_uehling_fm": 0.479
+    },
+    {
+      "name": "U + Cm",
+      "Z_tot": 188,
+      "R_cr_bare_mono_fm": 40.008,
+      "R_cr_uehling_mono_fm": 40.475,
+      "delta_R_cr_uehling_fm": 0.467
+    },
+    {
+      "name": "Cm + Cm",
+      "Z_tot": 192,
+      "R_cr_bare_mono_fm": 47.823,
+      "R_cr_uehling_mono_fm": 48.278,
+      "delta_R_cr_uehling_fm": 0.455
+    }
+  ]
+}
