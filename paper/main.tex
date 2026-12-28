@@ -32,7 +32,7 @@ When two bare heavy nuclei with combined charge $Z_{\mathrm{tot}} = Z_1 + Z_2 > 
 
 \section{Introduction}
 
-Quantum electrodynamics (QED) predicts a dramatic non-perturbative phase transition when a nuclear Coulomb field exceeds the Schwinger-like critical charge $Z_{\mathrm{crit}} \approx 173$~\cite{Pomeranchuk1945,Pieper1969,Zeldovich1971,Greiner1985}: the lowest bound $1s$ electronic orbital dives below the negative-energy continuum threshold $E = -m_e c^2$. If the $1s$ shell is vacant, the neutral vacuum becomes unstable and spontaneously decays into a charged vacuum by binding two electrons into the $1s$ shell while emitting two free positrons~\cite{Muller1972,Reinhardt1977,Popov2001}. Because no stable superheavy nucleus exists with $Z > 172$, the only terrestrial arena capable of creating supercritical Coulomb fields is a slow, near-barrier collision of two bare heavy nuclei such as $\mathrm{U}^{92+} + \mathrm{U}^{92+}$ ($Z_{\mathrm{tot}} = 184$) or $\mathrm{Cm}^{96+} + \mathrm{Cm}^{96+}$ ($Z_{\mathrm{tot}} = 192$), a flagship target of the upcoming FAIR facility at GSI Darmstadt~\cite{Maltsev2019,Popov2020,Shabaev2022}.
+Quantum electrodynamics (QED)~\cite{Schwinger1951} predicts a dramatic non-perturbative phase transition when a nuclear Coulomb field exceeds the Schwinger-like critical charge $Z_{\mathrm{crit}} \approx 173$~\cite{Pomeranchuk1945,Pieper1969,Zeldovich1971,Greiner1985}: the lowest bound $1s$ electronic orbital dives below the negative-energy continuum threshold $E = -m_e c^2$. If the $1s$ shell is vacant, the neutral vacuum becomes unstable and spontaneously decays into a charged vacuum by binding two electrons into the $1s$ shell while emitting two free positrons~\cite{Muller1972,Reinhardt1977,Popov2001}. Because no stable superheavy nucleus exists with $Z > 172$, the only terrestrial arena capable of creating supercritical Coulomb fields is a slow, near-barrier collision of two bare heavy nuclei such as $\mathrm{U}^{92+} + \mathrm{U}^{92+}$ ($Z_{\mathrm{tot}} = 184$) or $\mathrm{Cm}^{96+} + \mathrm{Cm}^{96+}$ ($Z_{\mathrm{tot}} = 192$), a flagship target of the upcoming FAIR facility at GSI Darmstadt~\cite{Maltsev2019,Popov2020,Shabaev2022}.
 
 From a theoretical perspective, supercritical heavy-ion collisions also mark the exact physical boundary of smooth continuum resummations. In our previous relativistic atomic studies ($Z \le 172$), finite-nucleus Pad\'e $[0/2]$ laws accurately tracked relativistic orbital contractions, chemical hardness, polarizabilities, and fine-structure doublets across the entire subcritical periodic table. Beyond $Z_{\mathrm{crit}} \approx 173$, however, no smooth perturbation expansion can capture the dissolution of a discrete bound state into the negative-energy Dirac continuum---a direct, non-perturbative spectral solver in the full positive- and negative-energy Dirac basis is mandatory.
 
@@ -184,7 +184,7 @@ Table~\ref{tab:td_yields} and Fig.~\ref{fig:td_spectra} demonstrate three key dy
 
 \section{Testing New Physics Beyond Standard QED at FAIR}
 
-Because the coupled-channel finite-nucleus Dirac engine reproduces standard supercritical QED to sub-percent precision in under $3\;\mathrm{s}$, it serves directly as a quantitative testbed for beyond-Standard-Model (BSM) interactions in the $E \sim 500\,E_S$ strong-field frontier ($E_S = m_e^2 c^3/(e\hbar) = 1.323\times 10^{18}\;\mathrm{V/m}$). We evaluate two concrete perturbations on top of $\mathrm{U}^{92+} + \mathrm{U}^{92+}$ ($Z_{\mathrm{tot}} = 184$, $N_{\mathrm{tot}} = 292$ neutrons):
+Because the coupled-channel finite-nucleus Dirac engine reproduces standard supercritical QED to sub-percent precision in under $3\;\mathrm{s}$, it serves directly as a quantitative testbed for beyond-Standard-Model (BSM) interactions in the $E \sim 500\,E_S$ strong-field frontier ($E_S = m_e^2 c^3/(e\hbar) = 1.323\times 10^{18}\;\mathrm{V/m}$~\cite{Schwinger1951}). We evaluate two concrete perturbations on top of $\mathrm{U}^{92+} + \mathrm{U}^{92+}$ ($Z_{\mathrm{tot}} = 184$, $N_{\mathrm{tot}} = 292$ neutrons):
 
 \subsection{Probe 1: Light Scalar Yukawa Fifth Forces ($0.1$--$100\;\mathrm{MeV}$)}
 
@@ -192,12 +192,12 @@ A hypothetical light scalar boson $\phi$ of mass $m_\phi$ coupling electrons and
 
 \subsection{Probe 2: Co-Arising / Born--Infeld Non-Linear Vacuum Permittivity}
 
-The complementarity reverses dramatically for non-linear vacuum electrodynamics~\cite{BornInfeld1934,Ellis2017}. Consider a Co-Arising dielectric vacuum susceptibility
+The complementarity reverses dramatically for non-linear vacuum electrodynamics~\cite{BornInfeld1934,Ellis2017}. Pioneering strong-field QED studies by Rafelski, Fulcher, and Greiner~\cite{Rafelski1971} and Soff, Rafelski, and Greiner~\cite{Soff1973} established that Born--Infeld electric-field saturation shifts supercritical diving to much larger $Z_{\mathrm{cr}}$ and set classic atomic bounds on the limiting field. Extending that insight to the Co-Arising quadratic dielectric vacuum susceptibility derived within our framework,
 \begin{equation}
   \epsilon_{\mathrm{eff}}(E) = \epsilon_0 \left[1 + \left(\frac{E}{E_*}\right)^2\right], \qquad \vec{D} = \epsilon_{\mathrm{eff}}(E)\,\vec{E},
   \label{eq:nl_qed}
 \end{equation}
-where $E_*$ is the non-linear vacuum scale (currently bounded by LHC ATLAS/CMS light-by-light scattering at $E_* \ge 100\text{--}150\,E_S \approx 1.3\text{--}2.0\times 10^{20}\;\mathrm{V/m}$~\cite{Ellis2017}). Solving the exact Cardano root of $E + E^3/E_*^2 = D(r)$ on the $\mathrm{U}+\mathrm{U}$ radial grid and integrating $\Delta V(r) = -\int_r^\infty (E - D)\,dr'$ yields the shifts in Table~\ref{tab:bsm} and Fig.~\ref{fig:bsm}(b):
+we benchmark this mechanism quantitatively inside our two-center $\mathrm{U}+\mathrm{U}$ collision engine against modern LHC ATLAS/CMS light-by-light scattering bounds ($E_* \ge 100\text{--}150\,E_S \approx 1.3\text{--}2.0\times 10^{20}\;\mathrm{V/m}$~\cite{Ellis2017}) and upcoming FAIR positron spectroscopy. Solving the exact Cardano root of $E + E^3/E_*^2 = D(r)$ on the $\mathrm{U}+\mathrm{U}$ radial grid and integrating $\Delta V(r) = -\int_r^\infty (E - D)\,dr'$ yields the shifts in Table~\ref{tab:bsm} and Fig.~\ref{fig:bsm}(b):
 \begin{enumerate}
   \item \textbf{Complete Quenching for $E_* \le 500\,E_S$:} Any non-linear dielectric scale up to $5\times$ beyond the LHC bound completely quenches supercritical diving in $\mathrm{U}+\mathrm{U}$ ($\Delta T_{e^+} = -278.7\;\mathrm{keV}$, $T_{e^+} = 0$). Simply observing spontaneous $\sim 280\text{--}300\;\mathrm{keV}$ positrons at FAIR immediately excludes $E_* \le 500\,E_S$.
   \item \textbf{Reach $100\times$ Beyond LHC Light-by-Light:} At $E_* = 1000\,E_S$ ($10\times$ LHC), the positron resonance drops by $-180.4\;\mathrm{keV}$ ($R_{\mathrm{cr}}$ shifts $-3.27\;\mathrm{fm}$). Even at $E_* = 10{,}000\,E_S = 1.32\times 10^{22}\;\mathrm{V/m}$ ($100\times$ beyond LHC), the positron peak still shifts by $-8.12\;\mathrm{keV}$---well within FAIR spectroscopic reach.
@@ -280,6 +280,15 @@ L. W. Fullerton and G. A. Rinker, Jr., Phys. Rev. A \textbf{13}, 1283 (1976).
 
 \bibitem{BornInfeld1934}
 M. Born and L. Infeld, Proc. R. Soc. London A \textbf{144}, 425 (1934).
+
+\bibitem{Schwinger1951}
+J. Schwinger, Phys. Rev. \textbf{82}, 664 (1951).
+
+\bibitem{Rafelski1971}
+J. Rafelski, L. P. Fulcher, and W. Greiner, Phys. Rev. Lett. \textbf{27}, 958 (1971).
+
+\bibitem{Soff1973}
+G. Soff, J. Rafelski, and W. Greiner, Phys. Rev. A \textbf{7}, 903 (1973).
 
 \bibitem{Ellis2017}
 J. Ellis, N. E. Mavromatos, and T. You, Phys. Rev. Lett. \textbf{118}, 261802 (2017).
